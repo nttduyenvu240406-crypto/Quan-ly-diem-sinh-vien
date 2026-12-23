@@ -59,5 +59,4 @@ ax.invert_yaxis()
 ax.grid(axis='x', linestyle='--', alpha=0.5)
 st.pyplot(fig)
 st.markdown('---')
-st.caption('Người thực hiện: Nguyễn Thị Thùy Duyên
-MSSV: 044308002662s')
+st.caption('Người thực hiện: Nguyễn Thị Thùy Duyên - MSSV: 044308002662')
