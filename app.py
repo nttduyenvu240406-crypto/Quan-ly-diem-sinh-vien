@@ -25,7 +25,7 @@ df["Xếp loại"] = df["Tổng Kết"].apply(xếp_loại)
 st.subheader("1. Bảng điểm tổng hợp")
 st.dataframe(df, use_container_width=True)
 st.subheader("2. Thống kê lớp học")
-diem_tb = df["Tổng_kếtt"].mean()
+diem_tb = df["Tổng_kết"].mean()
 sv_cao_nhat = df.loc[df["Tổng_kết"].idxmax()]
 sv_thap_nhat = df.loc[df["Tổng_kết"].idxmin()]
 so_sv_dat = (df["Tổng_kết"] >= 5.0).sum()
